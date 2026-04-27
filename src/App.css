@@ -351,16 +351,6 @@
   color: var(--text);
 }
 
-.support-cards-subsection {
-  margin-top: 16px;
-}
-
-.support-cards-subsection h3 {
-  margin: 0 0 10px;
-  font-size: 16px;
-  color: var(--text-h);
-}
-
 .upcoming-chests-section h2,
 .favorite-card-section h2 {
   margin-bottom: 12px;
