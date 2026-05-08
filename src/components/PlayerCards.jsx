@@ -5,17 +5,22 @@ function PlayerCards({ title, cards = [], onCardClick, getRarityColor }) {
 
   return (
     <div className="cards-section">
-      <h2>{title}</h2>
-      <div className="card-grid">
-        {cards.map((card) => (
-          <CardTile
-            key={card.name}
-            card={card}
-            onClick={onCardClick}
-            getRarityColor={getRarityColor}
-          />
-        ))}
-      </div>
+      <details className="dropdown-details">
+        <summary className="section-summary">
+          {title}
+          <span className="summary-count">{cards.length}</span>
+        </summary>
+        <div className="card-grid">
+          {cards.map((card) => (
+            <CardTile
+              key={card.name}
+              card={card}
+              onClick={onCardClick}
+              getRarityColor={getRarityColor}
+            />
+          ))}
+        </div>
+      </details>
     </div>
   );
 }
